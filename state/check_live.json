@@ -1,0 +1,42 @@
+{
+ "as_of": "2026-12-27T22:08:15Z",
+ "checks": [
+  {
+   "group": "live feed",
+   "name": "15-minute live feed run against a separate pass over the same blocks",
+   "ok": true,
+   "hard": false,
+   "detail": "the page's feed engine ran 15 minutes over blocks 104,245,616 to 104,246,300 (109 polls, 1 failed polls that were repeated): 83 events shown, 83 found by a separate eth_getLogs pass with the Python decoder (v3 swap 73, v4 swap 10); missed 0, extra 0, repeated 0, different content 0, wrong sender 0 of 81 checked transactions"
+  }
+ ],
+ "missed": [],
+ "extra": [],
+ "wrong": [],
+ "run": {
+  "started": "2026-12-27T21:52:10.171Z",
+  "minutes": 15,
+  "from_block": 104245616,
+  "to_block": 104246300,
+  "polls": 109,
+  "errors": 1,
+  "logs_seen": 299,
+  "events": 83,
+  "repeated": 0,
+  "new_pools": 0,
+  "gaps": [],
+  "states": [
+   {
+    "t": 1798408330171,
+    "s": "starting"
+   },
+   {
+    "t": 1798408381185,
+    "s": "retry",
+    "error": "node is behind, retrying",
+    "wait": 12000,
+    "fails": 1
+   }
+  ],
+  "registry_block": 104236257
+ }
+}
