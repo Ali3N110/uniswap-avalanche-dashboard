@@ -1646,5 +1646,21 @@
 "0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:103247104:21": {
 "ok": true,
 "why": "price before the block and the block's swap logs equal the store"
+},
+"0xf09c1708b0a2be248960329824b7960fe39e5b145b0fc7fd16ceda4adea19eba:95576940:6": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95674279:114": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x65de479b88abfe54eb1251cd375c61890234f6829c35e679b19247d06fafa608:95681180:73": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95714658:60": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
 }
 }
