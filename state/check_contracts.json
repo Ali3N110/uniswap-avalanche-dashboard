@@ -1,0 +1,75 @@
+{
+ "as_of": "2026-12-27T18:04:36Z",
+ "checks": [
+  {
+   "group": "contracts",
+   "name": "every configured contract has code",
+   "ok": true,
+   "hard": true,
+   "detail": "13 contracts checked"
+  },
+  {
+   "group": "contracts",
+   "name": "v3 position manager.factory() is the configured address",
+   "ok": true,
+   "hard": true,
+   "detail": "0x655c406ebfa14ee2006250925e54ec43ad184f8b returns 0x740b1c1de25031c31ff4fc9a62f554a55cdc1bad, expected 0x740b1c1de25031c31ff4fc9a62f554a55cdc1bad"
+  },
+  {
+   "group": "contracts",
+   "name": "v3 SwapRouter02.factory() is the configured address",
+   "ok": true,
+   "hard": true,
+   "detail": "0xbb00ff08d01d300023c629e8ffffcb65a5a578ce returns 0x740b1c1de25031c31ff4fc9a62f554a55cdc1bad, expected 0x740b1c1de25031c31ff4fc9a62f554a55cdc1bad"
+  },
+  {
+   "group": "contracts",
+   "name": "v3 QuoterV2.factory() is the configured address",
+   "ok": true,
+   "hard": true,
+   "detail": "0xbe0f5544ec67e9b3b2d979aaa43f18fd87e6257f returns 0x740b1c1de25031c31ff4fc9a62f554a55cdc1bad, expected 0x740b1c1de25031c31ff4fc9a62f554a55cdc1bad"
+  },
+  {
+   "group": "contracts",
+   "name": "v2 router.factory() is the configured address",
+   "ok": true,
+   "hard": true,
+   "detail": "0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24 returns 0x9e5a52f57b3038f1b8eee45f28b3c1967e22799c, expected 0x9e5a52f57b3038f1b8eee45f28b3c1967e22799c"
+  },
+  {
+   "group": "contracts",
+   "name": "v4 position manager.poolManager() is the configured address",
+   "ok": true,
+   "hard": true,
+   "detail": "0xb74b1f14d2754acfcbbe1a221023a5cf50ab8acd returns 0x06380c0e0912312b5150364b9dc4542ba0dbbc85, expected 0x06380c0e0912312b5150364b9dc4542ba0dbbc85"
+  },
+  {
+   "group": "contracts",
+   "name": "v4 StateView.poolManager() is the configured address",
+   "ok": true,
+   "hard": true,
+   "detail": "0xc3c9e198c735a4b97e3e683f391ccbdd60b69286 returns 0x06380c0e0912312b5150364b9dc4542ba0dbbc85, expected 0x06380c0e0912312b5150364b9dc4542ba0dbbc85"
+  },
+  {
+   "group": "contracts",
+   "name": "v3 position manager.WETH9() is the configured address",
+   "ok": true,
+   "hard": true,
+   "detail": "0x655c406ebfa14ee2006250925e54ec43ad184f8b returns 0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7, expected 0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7"
+  },
+  {
+   "group": "contracts",
+   "name": "v2 router.WETH() is the configured address",
+   "ok": true,
+   "hard": true,
+   "detail": "0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24 returns 0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7, expected 0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7"
+  },
+  {
+   "group": "contracts",
+   "name": "sampled registry pools report the Uniswap v3 factory",
+   "ok": true,
+   "hard": true,
+   "detail": "40 pools asked for factory()"
+  }
+ ]
+}

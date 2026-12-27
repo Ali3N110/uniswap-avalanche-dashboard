@@ -1,0 +1,10 @@
+store/
+__pycache__/
+*.pyc
+*.tmp
+.staging/
+node_modules/
+shots/
+.claude/
+state/v2_live_pairs.json
+data/

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uniswap on Avalanche: Trades, Liquidity and LPs</title>
+<meta name="description" content="Independent dashboard of Uniswap v2, v3 and v4 on Avalanche C-Chain: live trades, volume, liquidity, LP returns and market share, rebuilt every 6 hours from on-chain events and checked against DefiLlama.">
+<meta property="og:title" content="Uniswap on Avalanche: Trades, Liquidity and LPs">
+<meta property="og:description" content="Live trades, liquidity and LP data for Uniswap v2, v3 and v4 on Avalanche. Independent, built from on-chain events, checked against a second source.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ali3n110.github.io/uniswap-avalanche-dashboard/">
+<meta property="og:image" content="https://ali3n110.github.io/uniswap-avalanche-dashboard/assets/og.png?v=1">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/uPlot.min.css">
+<link rel="stylesheet" href="assets/style.css?v=1">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#overview" aria-label="Uniswap on Avalanche dashboard, overview">
+      <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="currentColor"/><path d="M8 12h13l-3.5-3.5M24 20H11l3.5 3.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Uniswap on Avalanche</span>
+    </a>
+    <div class="status" id="status" aria-live="polite">
+      <span class="st"><span class="k">Updated</span> <span id="st-updated">loading</span></span>
+      <span class="st hide-s"><span class="k">Block</span> <a id="st-block" href="#" rel="noopener">...</a></span>
+      <span class="st hide-m"><span class="k">Trade data from</span> <span id="st-start">...</span></span>
+      <a class="pill" id="st-health" href="#method">checking</a>
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch between dark and light theme" title="Dark or light">
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.5 0-.9-.1-1.4A5.5 5.5 0 0 1 13.4 3.1C12.9 3 12.5 3 12 3z"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="wrap nav" id="nav" aria-label="Sections">
+    <a href="#overview" data-tab="overview">Overview</a>
+    <a href="#live" data-tab="live">Live</a>
+    <a href="#trades" data-tab="trades">Trades</a>
+    <a href="#pools" data-tab="pools">Pools</a>
+    <a href="#liquidity" data-tab="liquidity">Liquidity and LPs</a>
+    <a href="#traders" data-tab="traders">Traders</a>
+    <a href="#method" data-tab="method">Methodology</a>
+  </nav>
+</header>
+<main class="wrap" id="view" tabindex="-1">
+  <h1 class="sr-only">Uniswap on Avalanche: Trades, Liquidity and LPs</h1>
+  <div id="stale" class="banner" hidden></div>
+  <div id="tab"><p class="note">Loading data.</p></div>
+</main>
+<footer class="wrap foot">
+  <p>Independent analysis by <a href="https://x.com/0x_Ali3N" rel="noopener">@0x_Ali3N</a>. Not affiliated with, endorsed by or connected to Uniswap Labs or the Uniswap Foundation. All times and days are UTC. An address is not a person, volume is not profit, and a fee APR is a past rate, not a promise. Nothing here is investment advice.</p>
+  <p>Data: Avalanche C-Chain RPC, Routescan, DefiLlama, GeckoTerminal. Code and method: <a href="https://github.com/Ali3N110/uniswap-avalanche-dashboard" rel="noopener">github.com/Ali3N110/uniswap-avalanche-dashboard</a>.</p>
+</footer>
+<script src="assets/vendor/uPlot.iife.min.js" defer></script>
+<script type="module" src="assets/app.js?v=1"></script>
+</body>
+</html>

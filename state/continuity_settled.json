@@ -1,0 +1,1650 @@
+{
+"0xf060634eac73a4989b1ab68699303815d050e9c7:94382463:16": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x8dc096ecc5cb7565daa9615d6b6b4e6d1ffb3b16cca4e0971dfaf0ed9cb55c63:95270702:73": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95712275:80": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x8ed0a5740267c5d1d366d785b526857924f37f5f555010dd16c020b0e06701de:95713674:50": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x01ed0722f62a5dd3212b04aed2a2065623a705bb:95735449:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95741027:8": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95788448:146": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95790436:144": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95790717:97": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95795747:57": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95835450:13": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95839674:336": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:95843008:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:95937575:17": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:95937575:67": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:96079449:35": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfc1e7bc60adfc151565c033521ee6ccbde027f54:96082091:107": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96092578:18": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96100683:316": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96399036:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96399458:26": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96400607:101": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96407150:22": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96437985:67": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:96875184:8": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:96883670:26": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:96885848:8": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x20d9530fb8ddd8648991e08094647b14da5495c4eff6a0227be8087e3f52de34:96887044:25": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96943044:3": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96959366:21": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x20d9530fb8ddd8648991e08094647b14da5495c4eff6a0227be8087e3f52de34:96962083:29": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x20d9530fb8ddd8648991e08094647b14da5495c4eff6a0227be8087e3f52de34:96962427:88": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96962545:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96967036:90": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x20d9530fb8ddd8648991e08094647b14da5495c4eff6a0227be8087e3f52de34:96967506:27": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x20d9530fb8ddd8648991e08094647b14da5495c4eff6a0227be8087e3f52de34:96974902:21": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96980337:19": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:96988987:31": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:96989063:86": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:96989078:24": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:97055455:24": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:97106473:39": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xc0a57a72cb7da55da2e50f664b1641570941618f:97117794:44": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:97291746:117": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:97535847:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf6d5bf087682231b9761f7f0f98b505f61084f68:97710405:6": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x840dbe82cac63c0ce2f9f92448ac3fcf44814c9a:98216321:17": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfc1e7bc60adfc151565c033521ee6ccbde027f54:98358991:4": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:98427770:22": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xd14b2a0d36ce4ce25c3a9610fc61958abd3c51e14c1744d60e3f2501d83a537f:99314915:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99319730:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493246:43": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493247:62": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493247:67": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493250:8": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493253:17": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493257:16": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493306:41": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493306:98": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493306:145": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493997:23": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493997:84": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99494008:14": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99494046:99": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99494071:54": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99494284:22": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99494284:126": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99494285:30": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99494301:26": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99494786:18": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99494804:42": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99495136:105": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99495136:150": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf49aa8ffffdcb2c21c3d1e39369ff34b67c9db0a:99495861:92": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0afc5e5ce385db00da88f8707446c328fc9caef62f66b6905220bec92229045b:99523993:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xd14b2a0d36ce4ce25c3a9610fc61958abd3c51e14c1744d60e3f2501d83a537f:99571934:31": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:99795521:57": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:99849642:161": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x65de479b88abfe54eb1251cd375c61890234f6829c35e679b19247d06fafa608:99860212:4": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xb35acd12b6393a575f800cd2abad67471b1d278f0f13dbb4bb4ef57598c6ea02:99953975:47": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf42727fc077a64967ebbe64f5cc8bc9ddae36af5:100004860:2": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf42727fc077a64967ebbe64f5cc8bc9ddae36af5:100005488:3": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf42727fc077a64967ebbe64f5cc8bc9ddae36af5:100008196:2": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf507db1ff1e3e77fc7d0d7130cea9bd8818de36532293b9c5f69afddd881d503:100088328:4": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:100103125:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:100110094:33": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100129059:16": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100129059:279": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100247567:75": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100247570:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xcea3c61705b68fefd8da1048ca69db1344180fcb:100269695:42": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x54ba397425a60361c684aeae22f2c7c78b24cf9068ea8fe8f0b7817439c6ba03:100307230:196": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:100309893:42": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100320726:68": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x075b6f68b05fe21205f8827323a6f9b747b09e93:100342855:22": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:100346336:48": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xb57969b80e0e9c659ab3a54d4dc6dc2972729c3f4e677ab9e7be5f758b69bba6:100352919:46": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x840dbe82cac63c0ce2f9f92448ac3fcf44814c9a:100389411:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x840dbe82cac63c0ce2f9f92448ac3fcf44814c9a:100389415:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100424820:69": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100424895:66": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100500400:65": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x840dbe82cac63c0ce2f9f92448ac3fcf44814c9a:100558416:26": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100809479:54": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100809554:70": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100809644:73": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:100810029:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100848088:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100848090:3": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:100887265:8": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100912873:59": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100912981:50": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b4c0301b7e6e3d31f259b3f112ced639f030a3:101350086:48": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:101365657:3": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x913beeb2545d640be1176501c7da0fcd85101f99:101639414:14": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:101659003:3": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x65de479b88abfe54eb1251cd375c61890234f6829c35e679b19247d06fafa608:101747333:31": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x65de479b88abfe54eb1251cd375c61890234f6829c35e679b19247d06fafa608:101747334:9": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:101824736:22": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:101824736:114": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x840dbe82cac63c0ce2f9f92448ac3fcf44814c9a:102085980:35": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:102231913:33": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7434b0d7374cdd930dc941955196df55b14da151c25a38fb72d1875aeaac1842:102242772:2": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102291369:40": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102306046:11": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102307540:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102311330:24": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102317817:15": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102318645:11": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102320301:2": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102325488:6": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102326734:9": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102327960:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102329177:13": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102340539:9": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102360303:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0afc5e5ce385db00da88f8707446c328fc9caef62f66b6905220bec92229045b:102386019:0": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102413345:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102432870:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0afc5e5ce385db00da88f8707446c328fc9caef62f66b6905220bec92229045b:102442582:18": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102448796:11": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102459816:8": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102461302:8": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf6d5bf087682231b9761f7f0f98b505f61084f68:102479079:13": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x913beeb2545d640be1176501c7da0fcd85101f99:102504456:3": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102553053:12": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102569125:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102589512:6": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102591683:43": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102591985:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102659669:15": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102661955:16": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:102663648:21": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102666627:18": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102668583:17": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102673305:11": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xe76015e568b71e03e9aebaad7848d42bf1055741003a0249edcf46231ba63b01:102743301:14": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xe76015e568b71e03e9aebaad7848d42bf1055741003a0249edcf46231ba63b01:102753256:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xe76015e568b71e03e9aebaad7848d42bf1055741003a0249edcf46231ba63b01:102761955:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x69412f8878b0f4352183abb5e313e5c1cf404599c2f196c2d012047ce80ca1ab:102782568:13": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7b602f98d71715916e7c963f51bfebc754ade2d0:102906297:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xc0a57a72cb7da55da2e50f664b1641570941618f:102986126:27": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x8f0937e5fab46761c4a1587d1a3337c319e9a131128d978069f268b3739bd501:103120927:14": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:103172198:13": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x3cdd31d8c01c695871d521b51edc8f164468e684072e26c2fc0697f5a03afe29:103247268:3": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xe76015e568b71e03e9aebaad7848d42bf1055741003a0249edcf46231ba63b01:103356198:2": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x65de479b88abfe54eb1251cd375c61890234f6829c35e679b19247d06fafa608:103515663:26": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:103966213:2": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xd1dcb97a5996b5aa659c2367b3bee61f1701f112:104057034:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:104065676:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x840dbe82cac63c0ce2f9f92448ac3fcf44814c9a:104072214:6": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:104079232:2": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xc1db4e1f82e6bfe1ec0e017774696d0022be774d:94687034:18": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xc1db4e1f82e6bfe1ec0e017774696d0022be774d:94690927:89": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x066b4f1124a578c51337bb13895fafdfca148599:95102298:56": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x066b4f1124a578c51337bb13895fafdfca148599:95102299:9": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95272471:16": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xc0a57a72cb7da55da2e50f664b1641570941618f:95345657:27": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x550d3e6c78c07806f35b49389299932e4c9dc575fc8424d9f71b5f5cfb7ef709:95498734:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x550d3e6c78c07806f35b49389299932e4c9dc575fc8424d9f71b5f5cfb7ef709:95498734:19": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x550d3e6c78c07806f35b49389299932e4c9dc575fc8424d9f71b5f5cfb7ef709:95498839:138": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x550d3e6c78c07806f35b49389299932e4c9dc575fc8424d9f71b5f5cfb7ef709:95498839:147": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x921cf0c62ffa5d194fd9af7b02804109b267f6f12952cdc9b7299d965cdd3592:95500559:6": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x921cf0c62ffa5d194fd9af7b02804109b267f6f12952cdc9b7299d965cdd3592:95503696:16": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xec9c2425e24cb42cc02d89e1af14bd12a12a24b9cd4734e0fe423604a8f9df45:95576942:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xd482c39898092b3d082716dfe2617715eeeef5f1f7ad3c9d3526c9dfcf91a0e7:95577148:33": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x8ed0a5740267c5d1d366d785b526857924f37f5f555010dd16c020b0e06701de:95577167:26": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x69412f8878b0f4352183abb5e313e5c1cf404599c2f196c2d012047ce80ca1ab:95623016:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0b948bc646c6b64e5471e9c67b9961b1d4e6dc0e:95635963:19": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0afc5e5ce385db00da88f8707446c328fc9caef62f66b6905220bec92229045b:95636077:112": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95668305:84": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95672259:18": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95672425:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95685080:33": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95685549:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95685549:21": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95685557:11": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95685557:27": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95685573:14": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95685573:74": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95685663:90": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95685671:9": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95685678:20": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95685690:9": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95686002:75": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95686386:418": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0afc5e5ce385db00da88f8707446c328fc9caef62f66b6905220bec92229045b:95688768:277": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95689308:31": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95692129:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95709439:70": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95748280:78": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95763401:141": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95764270:102": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0afc5e5ce385db00da88f8707446c328fc9caef62f66b6905220bec92229045b:95765770:59": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x65de479b88abfe54eb1251cd375c61890234f6829c35e679b19247d06fafa608:95766852:388": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:95774920:167": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:95778417:27": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95782969:20": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95783089:77": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95783141:4": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95784225:76": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95784829:33": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95786943:8": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95787138:15": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95788319:59": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95790459:38": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:95790462:64": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x6679e1385788ffc7b90321e993dca17b47a762f9:95806594:45": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x6679e1385788ffc7b90321e993dca17b47a762f9:95806594:56": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95823102:19": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95824406:26": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95824411:78": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95824584:34": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95828246:36": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95828283:68": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95828389:43": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95829136:82": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95829641:29": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95829725:25": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95832396:16": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95832653:24": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95832970:15": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0b948bc646c6b64e5471e9c67b9961b1d4e6dc0e:95888380:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:95938293:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:95938293:122": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95943116:53": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x9a68f0bbced6d6f1f63f0a61215742377ac9d325:95984830:180": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:95990989:88": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xa63be413e36e7b08dc90c7385888a35bff6e3f647ee749d5ce62e31501128ef2:95991627:19": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95992784:2": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95994149:32": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0afc5e5ce385db00da88f8707446c328fc9caef62f66b6905220bec92229045b:95994940:1": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0afc5e5ce385db00da88f8707446c328fc9caef62f66b6905220bec92229045b:95995557:73": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0afc5e5ce385db00da88f8707446c328fc9caef62f66b6905220bec92229045b:95995565:0": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95996488:2": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:95998912:22": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96069131:2": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96069406:49": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x3ec9bff20905ce0ac98496db38d7dd1a49416298b437a1475e29e5653edcc524:96077690:0": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:96079448:120": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfc1e7bc60adfc151565c033521ee6ccbde027f54:96082092:48": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96122416:54": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96122991:225": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96123581:89": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:96162146:6": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96190560:51": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:96200533:9": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x903a7103d13051d0f4e9e5d9b5134a5198a570806b50b3826b7ad01338fa13f8:96260390:6": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x903a7103d13051d0f4e9e5d9b5134a5198a570806b50b3826b7ad01338fa13f8:96260390:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x4599808d912bd662931c03939c154be8277d4187ca6501e459c2278299b7ac49:96277352:4": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x4599808d912bd662931c03939c154be8277d4187ca6501e459c2278299b7ac49:96277352:13": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96371535:265": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96375893:33": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96388446:241": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96388679:154": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96389677:38": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:96390315:26": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96401128:70": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96458852:177": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:96465510:34": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x6b3b11fe539efb2ec92c02342ad53eb2c9e9e91af2a9619a5a9b9c8d13107d97:96492797:29": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x90fbfd28f16fa163b914be6b9b3eeeb1c3e02fe5:96511854:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x29ec31ff68f772321493c6396fa51ca035b6e2b6:96532697:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xc3cc985ca717b8cc99457b66c7ba91630b01c8c12a373be07166b3bcc34e36c2:96738578:15": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:96747094:7": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:96747094:23": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:96777254:31": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xc0a57a72cb7da55da2e50f664b1641570941618f:96804353:28": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xc0a57a72cb7da55da2e50f664b1641570941618f:96812666:22": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xc0a57a72cb7da55da2e50f664b1641570941618f:96813090:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfe74ff9963652d64086e4467e64ceae7847ebf0139cb4046bcbe02c86e48f256:96829061:4": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xb1013d9052892af367b0371a331b084f74a7a4fc86d48879f97ba5a8337a582a:96855502:2": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:96858385:93": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:97428505:30": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x6874d3d2b99e6b75ed2fae390907e1d921d4b06b7f48fc6d3fe9c547507e369c:97441632:26": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:97546284:79": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf6d5bf087682231b9761f7f0f98b505f61084f68:97710400:22": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:97728745:61": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:97728753:12": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:97728829:178": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x840dbe82cac63c0ce2f9f92448ac3fcf44814c9a:97762053:9": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x840dbe82cac63c0ce2f9f92448ac3fcf44814c9a:97774260:14": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xa63be413e36e7b08dc90c7385888a35bff6e3f647ee749d5ce62e31501128ef2:97879857:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x840dbe82cac63c0ce2f9f92448ac3fcf44814c9a:97895699:9": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x840dbe82cac63c0ce2f9f92448ac3fcf44814c9a:97896048:24": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2ff3895a82f30da6094adacceeb62891a65eab61:97898045:24": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2ff3895a82f30da6094adacceeb62891a65eab61:97898045:37": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:97963883:6": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:98067050:116": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:98070171:20": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x840dbe82cac63c0ce2f9f92448ac3fcf44814c9a:98135755:21": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:98204193:13": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x4599808d912bd662931c03939c154be8277d4187ca6501e459c2278299b7ac49:98340609:12": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x4599808d912bd662931c03939c154be8277d4187ca6501e459c2278299b7ac49:98340609:15": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x90fbfd28f16fa163b914be6b9b3eeeb1c3e02fe5:98423346:3": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x7131aa334d6a3c0f4dbcd4ac8b56f87650dcc8e65edd7299812545b967bb5357:98679110:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:98734545:19": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x4599808d912bd662931c03939c154be8277d4187ca6501e459c2278299b7ac49:98812580:0": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x4599808d912bd662931c03939c154be8277d4187ca6501e459c2278299b7ac49:98812580:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:98825869:100": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:98894298:476": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x01ed0722f62a5dd3212b04aed2a2065623a705bb:98952313:286": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:98952318:134": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:98952322:370": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfc1e7bc60adfc151565c033521ee6ccbde027f54:98957590:72": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99023675:54": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:99106160:36": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:99135102:12": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xd14b2a0d36ce4ce25c3a9610fc61958abd3c51e14c1744d60e3f2501d83a537f:99314426:18": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xd14b2a0d36ce4ce25c3a9610fc61958abd3c51e14c1744d60e3f2501d83a537f:99314848:0": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xd14b2a0d36ce4ce25c3a9610fc61958abd3c51e14c1744d60e3f2501d83a537f:99314848:6": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xd14b2a0d36ce4ce25c3a9610fc61958abd3c51e14c1744d60e3f2501d83a537f:99314886:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99319729:2": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x78b58a7e21b08f1fceb8d6ae9a235abb900b5716:99465853:8": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf49aa8ffffdcb2c21c3d1e39369ff34b67c9db0a:99488413:150": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99488566:192": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf49aa8ffffdcb2c21c3d1e39369ff34b67c9db0a:99488737:33": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf49aa8ffffdcb2c21c3d1e39369ff34b67c9db0a:99489000:33": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf49aa8ffffdcb2c21c3d1e39369ff34b67c9db0a:99489055:36": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99492860:113": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99492882:236": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99492941:122": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493104:100": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493126:17": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493126:34": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493152:53": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493176:80": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493187:146": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493197:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493209:24": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493245:20": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493320:25": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493320:75": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493325:28": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493337:47": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493398:78": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493420:58": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493440:26": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493442:20": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493760:39": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493833:100": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493841:59": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493872:76": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493891:69": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493927:83": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99493979:114": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0b948bc646c6b64e5471e9c67b9961b1d4e6dc0e:99936209:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99942998:177": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99943007:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99943007:15": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99943007:21": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99943007:31": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:99943008:27": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100129084:24": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100129084:84": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100129092:49": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100129094:55": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x299f676431523c8a74e25752a53febe084dbbc25:100134060:30": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x43fb9c3fd6715e872272b0caab968a97692726eb:100167474:28": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x54ba397425a60361c684aeae22f2c7c78b24cf9068ea8fe8f0b7817439c6ba03:100198316:117": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x43fb9c3fd6715e872272b0caab968a97692726eb:100206843:76": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x91a0aff7ed38ecb29b5ecaafb78f124d1aae8e92391a97a3e985f3e051e32904:100214396:29": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100247353:50": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100247355:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100247401:58": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100247404:22": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100848086:72": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100848086:122": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:100912945:55": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:100943453:25": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x0afc5e5ce385db00da88f8707446c328fc9caef62f66b6905220bec92229045b:100992107:5": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x804226ca4edb38e7ef56d16d16e92dc3223347a0:101015249:9": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf6d5bf087682231b9761f7f0f98b505f61084f68:101059421:40": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x91a0aff7ed38ecb29b5ecaafb78f124d1aae8e92391a97a3e985f3e051e32904:101148522:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:101161418:45": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:101161424:31": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:101161447:54": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x975d4286bdb7b2989c8129f0b7c1299b166a11b3:101161449:20": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:101171529:50": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xb292292b84a8d2ddc7996f687ad919be38e7c4dfe97d37e2ca33691ab5304f4f:101171808:31": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xf060634eac73a4989b1ab68699303815d050e9c7:101266163:20": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x23510c54187d296f8d2e5c6118fc34561150771a58939f5a479e24b8830d5da8:101341802:14": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x23510c54187d296f8d2e5c6118fc34561150771a58939f5a479e24b8830d5da8:101341802:34": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x840dbe82cac63c0ce2f9f92448ac3fcf44814c9a:103118782:11": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0xfae3f424a0a47706811521e3ee268f00cfb5c45e:103182529:3": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:103182554:11": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:103183810:9": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:103218914:14": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:103219036:10": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:103219280:78": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:103220184:17": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+},
+"0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b:103247104:21": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
+}
+}

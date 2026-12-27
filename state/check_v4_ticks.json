@@ -1,0 +1,21 @@
+{
+ "as_of": "2026-12-27T21:23:07Z",
+ "block": 104236257,
+ "checks": [
+  {
+   "group": "completeness",
+   "name": "v4: every tick holds the liquidity the chain reports",
+   "hard": true,
+   "ok": true,
+   "detail": "19,970 ticks of 6,127 v4 pools: replayed gross and net liquidity against StateView.getTickLiquidity, 19,970 equal, 0 different, 0 not read; 1 transactions the discovery had missed were read from the chain and merged in this run",
+   "value": 19970,
+   "different": 0,
+   "unread": 0,
+   "note": "covers every position, also those not held through the PositionManager"
+  }
+ ],
+ "different": [],
+ "repaired_txs": [
+  "0x0cae26da2bf317932ca2039c61327a65bc9a2aca9e00aba6f2aa2aaf97b1f0f3"
+ ]
+}
