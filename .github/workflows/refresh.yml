@@ -1,0 +1,106 @@
+name: Refresh data
+
+on:
+  schedule:
+    - cron: "23 1,7,13,19 * * *"   # every 6 hours, at an off-hour minute (UTC)
+  workflow_dispatch:
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  RELEASE_TAG: data
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170   # leaves room to wait out one RPC lockout (see MAX_RETRY_AFTER in scripts/uni/net.py)
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests -p "test_pipeline.py" -v
+
+      - name: Download the event store and the last published data from the data release
+        run: |
+          mkdir -p store
+          gh release download "$RELEASE_TAG" --dir store --pattern "*.csv.gz" --pattern "*.json.gz" --clobber
+          gh release download "$RELEASE_TAG" --dir /tmp --pattern "site-data.tar.gz" --clobber
+          tar -xzf /tmp/site-data.tar.gz
+          ls -la store data
+          (cd store && sha256sum *.gz | sort -k2) > /tmp/before.sha
+
+      # build_data.py also runs the swap chain test (scripts/verify_continuity.py) and the repairs right after the sync
+      - name: Sync, build and validate
+        run: python -u scripts/build_data.py
+
+      - name: Second decode of a random sample, from raw receipts
+        run: python -u scripts/verify_receipts.py --swaps 200 --liq 100
+
+      - name: Store against eth_getLogs on random block ranges
+        run: python -u scripts/verify_completeness.py --ranges 12
+
+      - name: Skeptical recompute of the headline figures
+        run: python -u scripts/verify_headlines.py
+
+      - name: Fold the separate checks into validation.json
+        run: python scripts/fold_checks.py
+
+      - name: Data contract and headless render check on the new data
+        run: |
+          python -m unittest discover -s tests -p "test_frontend_contract.py" -v
+          python scripts/check_render.py
+
+      # Everything below runs only when every check above passed. A failed run changes nothing: the release,
+      # the repository and the published page keep the last good data.
+      - name: Upload changed store files and the new page data to the data release
+        run: |
+          (cd store && sha256sum *.gz | sort -k2) > /tmp/after.sha
+          changed=$(comm -13 /tmp/before.sha /tmp/after.sha | awk '{print $2}')
+          if [ -n "$changed" ]; then
+            echo "uploading: $changed"
+            (cd store && gh release upload "$RELEASE_TAG" $changed --clobber)
+          else
+            echo "no store file changed"
+          fi
+          tar -czf /tmp/site-data.tar.gz data
+          gh release upload "$RELEASE_TAG" /tmp/site-data.tar.gz --clobber
+
+      - name: Commit state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "state: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase --autostash
+            git push
+          fi
+
+      - name: Assemble the page
+        run: |
+          mkdir _site
+          cp -r index.html assets data _site/
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5

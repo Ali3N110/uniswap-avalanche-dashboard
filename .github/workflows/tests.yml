@@ -1,0 +1,38 @@
+name: Tests
+
+on:
+  push:
+    paths: ["scripts/**", "tests/**", "assets/**", "index.html", ".github/workflows/tests.yml"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Last published data (the page data is not committed; it lives in the data release)
+        run: |
+          gh release download data --dir /tmp --pattern "site-data.tar.gz" --clobber
+          tar -xzf /tmp/site-data.tar.gz
+      - name: Unit tests and data contract
+        run: python -m unittest discover -s tests -v
+      - name: JavaScript syntax
+        run: |
+          for f in assets/app.js assets/live-core.js assets/tabs/*.js; do cp "$f" /tmp/check.mjs && node --check /tmp/check.mjs && echo "ok $f"; done
+          node --check scripts/verify_live.mjs
+      - name: Headless render check
+        run: python scripts/check_render.py

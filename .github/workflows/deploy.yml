@@ -1,0 +1,48 @@
+name: Deploy page
+
+# Publishes the page code together with the last good data (the site-data.tar.gz asset of the data release).
+# The data itself is only ever replaced by the Refresh workflow, after its checks passed.
+
+on:
+  push:
+    branches: [main]
+    paths: ["index.html", "assets/**", ".github/workflows/deploy.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Last good data
+        run: |
+          gh release download data --dir /tmp --pattern "site-data.tar.gz" --clobber
+          tar -xzf /tmp/site-data.tar.gz
+          test -f data/kpis.json
+      - name: Assemble the page
+        run: |
+          mkdir _site
+          cp -r index.html assets data _site/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5
