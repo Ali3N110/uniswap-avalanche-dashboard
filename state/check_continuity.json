@@ -1,20 +1,20 @@
 {
- "as_of": "2026-12-27T23:08:54Z",
+ "as_of": "2026-12-28T05:33:18Z",
  "checks": [
   {
    "group": "completeness",
    "name": "swap chain: each swap starts at the price the previous one ended at",
    "hard": true,
    "ok": true,
-   "detail": "3,256,496 pairs of consecutive swaps in v3 and hookless v4 pools, blocks 94,159,942 to 104,249,171. 3,031,842 (93.1%) are consistent with the pool formula, so no swap is missing between them. 422 do not fit the formula; 417 of them were settled on chain as swaps that passed through a whole position, 0 point to a missing event, 5 are not settled yet. 224,232 pairs are not testable because the liquidity changed between them. By volume: 745,509,189 USD tested, 213,393,239 USD not testable. 45,811 swaps of v4 pools with hooks are left out.",
-   "value": 3032259,
-   "tested": 3031842,
-   "settled_on_chain": 417,
+   "detail": "3,259,519 pairs of consecutive swaps in v3 and hookless v4 pools, blocks 94,159,942 to 104,270,497. 3,034,605 (93.1%) are consistent with the pool formula, so no swap is missing between them. 422 do not fit the formula; 418 of them were settled on chain as swaps that passed through a whole position, 0 point to a missing event, 4 are not settled yet. 224,492 pairs are not testable because the liquidity changed between them. By volume: 745,612,436 USD tested, 213,406,565 USD not testable. 45,827 swaps of v4 pools with hooks are left out.",
+   "value": 3035023,
+   "tested": 3034605,
+   "settled_on_chain": 418,
    "broken": 0,
-   "pending": 5,
-   "open": 224232,
-   "tested_volume_usd": 745509189,
-   "open_volume_usd": 213393239,
+   "pending": 4,
+   "open": 224492,
+   "tested_volume_usd": 745612436,
+   "open_volume_usd": 213406565,
    "note": "a swap missing from the store between two tested swaps would make the second one inconsistent"
   },
   {
@@ -22,27 +22,27 @@
    "name": "swap chain: pairs waiting for their on-chain check",
    "hard": false,
    "ok": false,
-   "detail": "5 pairs that do not fit the formula could not be read on chain in this run",
-   "value": 5
+   "detail": "4 pairs that do not fit the formula could not be read on chain in this run",
+   "value": 4
   }
  ],
  "by_version": {
   "3": {
-   "links": 2606422,
-   "tested": 2424615,
-   "open": 181477,
+   "links": 2608915,
+   "tested": 2426893,
+   "open": 181692,
    "crossed": 330
   },
   "4": {
-   "links": 650074,
-   "tested": 607227,
-   "open": 42755,
+   "links": 650604,
+   "tested": 607712,
+   "open": 42800,
    "crossed": 92
   }
  },
  "volume_usd": {
-  "tested": 745509189,
-  "open": 213393239,
+  "tested": 745612436,
+  "open": 213406565,
   "crossed": 176802
  },
  "broken": [],
