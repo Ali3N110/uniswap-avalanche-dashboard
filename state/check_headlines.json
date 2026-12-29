@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-29T05:26:26Z",
+ "as_of": "2026-12-29T14:42:43Z",
  "data_as_of": "2026-12-28",
- "kpis_generated_at": "2026-12-29T04:55:04Z",
+ "kpis_generated_at": "2026-12-29T14:09:53Z",
  "checks": [
   {
    "group": "headline recompute",
@@ -233,10 +233,10 @@
    "name": "finding: mevUSDC held by the v4 PoolManager, balance read again, fresh DefiLlama price",
    "ok": true,
    "hard": false,
-   "detail": "recompute $7,344,415.99 vs published $7,342,994.00 (+0.02%, tolerance 10%)",
-   "value": 7344415.99,
-   "ref": 7342994.0,
-   "diff_pct": 0.019,
+   "detail": "recompute $7,367,432.75 vs published $7,365,937.00 (+0.02%, tolerance 10%)",
+   "value": 7367432.75,
+   "ref": 7365937.0,
+   "diff_pct": 0.02,
    "tol_pct": 10
   },
   {
@@ -244,7 +244,7 @@
    "name": "finding: the token is most of DefiLlama's v4 TVL on Avalanche",
    "ok": true,
    "hard": false,
-   "detail": "mevUSDC $7,344,416 against DefiLlama v4 TVL on Avalanche $7,844,453 (2026-12-29); all chains $922,518,221"
+   "detail": "mevUSDC $7,367,433 against DefiLlama v4 TVL on Avalanche $7,870,820 (2026-12-29); all chains $922,899,699"
   },
   {
    "group": "headline recompute",
