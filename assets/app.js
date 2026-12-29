@@ -313,7 +313,7 @@ function setStatus(meta, health) {
     banner.className = 'banner' + (cls === 'bad' ? ' bad' : '');
     banner.textContent = health.status !== 'ok'
       ? `The last refresh did not pass its checks, so this page still shows the data of ${fmt.dt(meta.generated_at)}.`
-      : `This data is ${Math.round(age)} hours old. The refresh runs every 6 hours; the latest run is late or failed.`;
+      : `This data is ${Math.round(age)} hours old. The refresh runs about every 6 hours; the latest run is late or failed.`;
   }
 }
 

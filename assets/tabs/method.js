@@ -10,7 +10,7 @@ export async function mount(root, app) {
 
   root.append(h('div', { class: 'prose' },
     h('h2', { style: { fontSize: '18px', marginBottom: '6px' } }, 'How this dashboard is built'),
-    P('An independent, open-source index of Uniswap v2, v3 and v4 on the Avalanche C-Chain. It is not affiliated with or endorsed by Uniswap Labs or the Uniswap Foundation. A Python pipeline (standard library only) runs on GitHub Actions every 6 hours, reads the chain, checks the result and commits small JSON files that this static page loads. There is no server and no API key. Code, decisions and tests are in the ', ext(repo, 'repository'), '.'),
+    P('An independent, open-source index of Uniswap v2, v3 and v4 on the Avalanche C-Chain. It is not affiliated with or endorsed by Uniswap Labs or the Uniswap Foundation. A Python pipeline (standard library only) runs on GitHub Actions about every 6 hours, reads the chain, checks the result and commits small JSON files that this static page loads. There is no server and no API key. Code, decisions and tests are in the ', ext(repo, 'repository'), '.'),
     P('All days are UTC. The current, unfinished day is never shown in daily figures. Nothing is interpolated: a missing value stays empty.')));
 
   root.append(section('Coverage', null, table([

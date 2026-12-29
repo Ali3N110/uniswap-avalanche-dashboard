@@ -3,7 +3,7 @@
 Live: https://ali3n110.github.io/uniswap-avalanche-dashboard/
 
 An independent, open dashboard of Uniswap v2, v3 and v4 on the Avalanche C-Chain. It is built from on-chain
-events, refreshed every 6 hours by a GitHub Action, and every headline figure is checked against a second
+events, refreshed about every 6 hours by a GitHub Action, and every headline figure is checked against a second
 source before it is published. It is not affiliated with Uniswap Labs or the Uniswap Foundation.
 
 ## Questions it answers

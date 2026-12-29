@@ -327,5 +327,37 @@ class Report(unittest.TestCase):
         self.assertEqual(rep.summary(), {"checks": 4, "passed": 1, "failed_hard": 2, "warnings": 1})
 
 
+class RefreshGate(unittest.TestCase):
+    NOW = 1798520000
+
+    def setUp(self):
+        self.g = load("should_refresh")
+
+    def run_at(self, hours_ago, **kw):
+        import time
+        at = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(self.NOW - hours_ago * 3600))
+        return dict({"id": 1, "status": "completed", "conclusion": "success", "updated_at": at}, **kw)
+
+    def ask(self, age_h, runs=(), event="schedule"):
+        last = None if age_h is None else self.NOW - age_h * 3600
+        return self.g.decide(event, self.NOW, last, list(runs), own_id=99)[0]
+
+    def test_age_decides(self):
+        self.assertFalse(self.ask(4.9))
+        self.assertTrue(self.ask(5.0))
+        self.assertTrue(self.ask(None))
+
+    def test_by_hand_always_runs(self):
+        self.assertTrue(self.ask(0.1, [self.run_at(0, status="in_progress")], event="workflow_dispatch"))
+
+    def test_active_run_blocks_but_not_itself(self):
+        self.assertFalse(self.ask(9, [self.run_at(0, status="in_progress", conclusion=None)]))
+        self.assertTrue(self.ask(9, [self.run_at(0, id=99, status="in_progress", conclusion=None)]))
+
+    def test_wait_after_failure(self):
+        self.assertFalse(self.ask(9, [self.run_at(1, conclusion="failure")]))
+        self.assertTrue(self.ask(9, [self.run_at(3.5, conclusion="failure")]))
+
+
 if __name__ == "__main__":
     unittest.main()

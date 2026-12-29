@@ -2,24 +2,39 @@ name: Refresh data
 
 on:
   schedule:
-    - cron: "23 1,7,13,19 * * *"   # every 6 hours, at an off-hour minute (UTC)
+    # GitHub delays and drops scheduled runs, so this ticks every hour. scripts/should_refresh.py lets a tick do
+    # the full work only when the published data is old enough, which gives a refresh about every 6 hours.
+    - cron: "23 * * * *"
   workflow_dispatch:
-
-concurrency:
-  group: site
-  cancel-in-progress: false
 
 permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read
 
 env:
   GH_TOKEN: ${{ github.token }}
   RELEASE_TAG: data
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.gate.outputs.run }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: gate
+        run: python3 scripts/should_refresh.py
+
   refresh:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
+    # on the job, not the workflow: a skipped tick must not push a waiting page deployment out of the queue
+    concurrency:
+      group: site
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 170   # leaves room to wait out one RPC lockout (see MAX_RETRY_AFTER in scripts/uni/net.py)
     environment:
