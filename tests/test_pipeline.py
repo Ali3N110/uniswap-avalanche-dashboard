@@ -350,6 +350,11 @@ class RefreshGate(unittest.TestCase):
     def test_by_hand_always_runs(self):
         self.assertTrue(self.ask(0.1, [self.run_at(0, status="in_progress")], event="workflow_dispatch"))
 
+    def test_timer_follows_the_same_rules_as_the_schedule(self):
+        self.assertFalse(self.ask(4.9, event="timer"))
+        self.assertTrue(self.ask(5.5, event="timer"))
+        self.assertFalse(self.ask(9, [self.run_at(0, status="in_progress", conclusion=None)], event="timer"))
+
     def test_active_run_blocks_but_not_itself(self):
         self.assertFalse(self.ask(9, [self.run_at(0, status="in_progress", conclusion=None)]))
         self.assertTrue(self.ask(9, [self.run_at(0, id=99, status="in_progress", conclusion=None)]))

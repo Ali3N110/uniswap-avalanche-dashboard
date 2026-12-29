@@ -1,0 +1,24 @@
+name: Refresh timer
+
+# Starts the next refresh without GitHub's schedule, which drops most of its runs. The job waits for the wait timer
+# of the "refresh-timer" environment (300 minutes, set in the repository settings) and uses no runner while it waits.
+# Every refresh arms it again; a newer timer replaces the older one, so there is never more than one.
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: refresh-timer
+  cancel-in-progress: true
+
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: refresh-timer
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run refresh.yml -R "$GITHUB_REPOSITORY" --ref main -f timer=true

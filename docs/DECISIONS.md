@@ -196,6 +196,10 @@ accurate option that the free data sources allow, say what it costs, and never f
 37f. **Hourly ticks, a refresh about every 6 hours.** GitHub started only two of the first scheduled runs, 15 hours
     apart. The workflow now ticks every hour and `scripts/should_refresh.py` skips a tick while the published
     data is under 5 hours old, while another run is active, or for 3 hours after a failed run.
+37g. **A timer starts the next refresh.** The hourly schedule was not enough either: its first run came 9 hours
+    after the change. Each refresh now ends by starting `refresh-timer.yml`, which waits 300 minutes on the wait
+    timer of the `refresh-timer` environment and then starts the next refresh. The hourly schedule stays as the
+    backup in case the chain breaks. No key or outside service is involved.
 38. **Independent project.** No Uniswap logo, no copy of the Uniswap interface. The mark is two arrows on an
     Avalanche-red tile. The footer and the Methodology tab state that the project is not affiliated.
 39. **Untrusted text.** Token symbols, contract names and API strings are cut to printable ASCII in the

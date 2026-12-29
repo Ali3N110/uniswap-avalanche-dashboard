@@ -1,8 +1,8 @@
-"""Decides whether an hourly tick of the Refresh workflow starts a full refresh.
+"""Decides whether a tick of the Refresh workflow (hourly schedule or refresh timer) starts a full refresh.
 
 GitHub starts scheduled runs late and drops some of them, so four slots a day left gaps of up to 15 hours.
-The workflow therefore ticks every hour, and a tick does the full work only when the published data is old
-enough. A run started by hand always refreshes.
+Each refresh therefore arms a timer for the next one (refresh-timer.yml), with an hourly schedule as the backup,
+and a tick does the full work only when the published data is old enough. A run started by hand always refreshes.
 
 Writes run=true or run=false to $GITHUB_OUTPUT. If the age of the data cannot be read, it refreshes.
 """
@@ -14,6 +14,7 @@ import urllib.request
 
 SITE = os.environ.get("SITE_URL", "https://ali3n110.github.io/uniswap-avalanche-dashboard/")
 MIN_AGE_H = 5.0       # generated_at is set about half an hour into a run, so runs start about 6 hours apart
+TICKS = ("schedule", "timer")
 FAILED_WAIT_H = 3.0   # after a failed run, wait this long before the next try
 
 
@@ -23,7 +24,7 @@ def ts(text):
 
 def decide(event, now, last_success, runs, own_id=None):
     """runs: runs of this workflow as the GitHub API lists them. Returns (run?, reason)."""
-    if event != "schedule":
+    if event not in TICKS:
         return True, "started by hand"
     others = [r for r in runs if str(r.get("id")) != str(own_id)]
     # another tick that is only deciding also counts as active for a few seconds; the next tick makes up for it
@@ -45,9 +46,9 @@ def get(url, headers=None):
 
 
 def main():
-    event = os.environ.get("GITHUB_EVENT_NAME", "schedule")
+    event = os.environ.get("TRIGGER") or os.environ.get("GITHUB_EVENT_NAME", "schedule")
     now, last, runs = time.time(), None, []
-    if event == "schedule":
+    if event in TICKS:
         try:
             last = ts(get(SITE + "data/health.json?t=%d" % now)["last_success"])
         except Exception as e:  # noqa: BLE001

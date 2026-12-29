@@ -4,8 +4,14 @@ on:
   schedule:
     # GitHub delays and drops scheduled runs, so this ticks every hour. scripts/should_refresh.py lets a tick do
     # the full work only when the published data is old enough, which gives a refresh about every 6 hours.
+    # It is only the backup: the timer job at the end arms refresh-timer.yml, which starts the next refresh.
     - cron: "23 * * * *"
   workflow_dispatch:
+    inputs:
+      timer:
+        description: Set by refresh-timer.yml. Leave it off to refresh whatever the age of the data.
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -26,7 +32,20 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - id: gate
+        env:
+          TRIGGER: ${{ inputs.timer && 'timer' || github.event_name }}
         run: python3 scripts/should_refresh.py
+
+  # runs after a failed refresh too, so one bad run does not stop the chain
+  timer:
+    needs: [gate, refresh]
+    if: always() && needs.gate.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - run: gh workflow run refresh-timer.yml -R "$GITHUB_REPOSITORY" --ref main
 
   refresh:
     needs: gate
