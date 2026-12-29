@@ -1,88 +1,88 @@
 {
- "as_of": "2026-12-29T14:41:17Z",
+ "as_of": "2026-12-29T20:38:18Z",
  "checks": [
   {
    "group": "completeness",
    "name": "store equals eth_getLogs on random block ranges",
    "hard": true,
    "ok": true,
-   "detail": "12 random ranges of 100 blocks between block 94,159,928 and 104,377,627: the RPC returned 242 Uniswap pool logs (v3_swap 205, v4_swap 35, v4_modify 2); 0 of them are missing from the store and the store has 0 rows the RPC does not return. 774 logs with the same topics came from pools of other DEXs and were ignored"
+   "detail": "12 random ranges of 100 blocks between block 94,159,928 and 104,398,904: the RPC returned 634 Uniswap pool logs (v3_swap 492, v3_mint 1, v2_swap 2, v4_swap 136, v4_modify 3); 0 of them are missing from the store and the store has 0 rows the RPC does not return. 1,734 logs with the same topics came from pools of other DEXs and were ignored"
   },
   {
    "group": "completeness",
    "name": "Routescan returns the same logs as the RPC on those ranges",
    "hard": false,
    "ok": true,
-   "detail": "Routescan returned 242 Uniswap pool logs for the same ranges against 242 from the RPC: 0 missing at Routescan, 0 listed by Routescan but not by the RPC. Routescan is only used to find transactions; rows come from RPC receipts",
+   "detail": "Routescan returned 634 Uniswap pool logs for the same ranges against 634 from the RPC: 0 missing at Routescan, 0 listed by Routescan but not by the RPC. Routescan is only used to find transactions; rows come from RPC receipts",
    "note": "A log missing at Routescan matters only if no other log of the same transaction was listed."
   }
  ],
  "ranges": [
   [
-   94737127,
-   94737226
+   94588950,
+   94589049
   ],
   [
-   95145329,
-   95145428
+   95859016,
+   95859115
   ],
   [
-   95909930,
-   95910029
+   95958958,
+   95959057
   ],
   [
-   97214677,
-   97214776
+   97319320,
+   97319419
   ],
   [
-   97948798,
-   97948897
+   98226792,
+   98226891
   ],
   [
-   99195959,
-   99196058
+   98847969,
+   98848068
   ],
   [
-   100052701,
-   100052800
+   99534812,
+   99534911
   ],
   [
-   100680678,
-   100680777
+   100738767,
+   100738866
   ],
   [
-   101359674,
-   101359773
+   101486836,
+   101486935
   ],
   [
-   102389141,
-   102389240
+   102116800,
+   102116899
   ],
   [
-   103277469,
-   103277568
+   103137519,
+   103137618
   ],
   [
-   103691590,
-   103691689
+   104232386,
+   104232485
   ]
  ],
  "rpc_logs_by_event": {
-  "v3_swap": 205,
-  "v3_mint": 0,
+  "v3_swap": 492,
+  "v3_mint": 1,
   "v3_burn": 0,
   "v3_collect": 0,
-  "v2_swap": 0,
+  "v2_swap": 2,
   "v2_mint": 0,
   "v2_burn": 0,
-  "v4_swap": 35,
-  "v4_modify": 2
+  "v4_swap": 136,
+  "v4_modify": 3
  },
  "missing_in_store": [],
  "extra_in_store": [],
  "routescan": {
   "phantom": [],
   "missing": [],
-  "logs": 242
+  "logs": 634
  }
 }

@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-29T14:42:43Z",
+ "as_of": "2026-12-29T20:39:05Z",
  "data_as_of": "2026-12-28",
- "kpis_generated_at": "2026-12-29T14:09:53Z",
+ "kpis_generated_at": "2026-12-29T20:07:39Z",
  "checks": [
   {
    "group": "headline recompute",
@@ -144,7 +144,7 @@
    "name": "24H TVL tile equals the last day of the TVL series",
    "ok": true,
    "hard": true,
-   "detail": "tile 13339859.37 vs series 13339859.37"
+   "detail": "tile 13339859.41 vs series 13339859.41"
   },
   {
    "group": "headline recompute",
@@ -158,7 +158,7 @@
    "name": "7D TVL tile equals the last day of the TVL series",
    "ok": true,
    "hard": true,
-   "detail": "tile 13339859.37 vs series 13339859.37"
+   "detail": "tile 13339859.41 vs series 13339859.41"
   },
   {
    "group": "headline recompute",
@@ -172,7 +172,7 @@
    "name": "30D TVL tile equals the last day of the TVL series",
    "ok": true,
    "hard": true,
-   "detail": "tile 13339859.37 vs series 13339859.37"
+   "detail": "tile 13339859.41 vs series 13339859.41"
   },
   {
    "group": "headline recompute",
@@ -233,10 +233,10 @@
    "name": "finding: mevUSDC held by the v4 PoolManager, balance read again, fresh DefiLlama price",
    "ok": true,
    "hard": false,
-   "detail": "recompute $7,367,432.75 vs published $7,365,937.00 (+0.02%, tolerance 10%)",
-   "value": 7367432.75,
-   "ref": 7365937.0,
-   "diff_pct": 0.02,
+   "detail": "recompute $7,382,409.22 vs published $7,380,550.00 (+0.03%, tolerance 10%)",
+   "value": 7382409.22,
+   "ref": 7380550.0,
+   "diff_pct": 0.025,
    "tol_pct": 10
   },
   {
@@ -244,16 +244,16 @@
    "name": "finding: the token is most of DefiLlama's v4 TVL on Avalanche",
    "ok": true,
    "hard": false,
-   "detail": "mevUSDC $7,367,433 against DefiLlama v4 TVL on Avalanche $7,870,820 (2026-12-29); all chains $922,899,699"
+   "detail": "mevUSDC $7,382,409 against DefiLlama v4 TVL on Avalanche $7,884,464 (2026-12-29); all chains $915,579,356"
   },
   {
    "group": "headline recompute",
    "name": "v3 TVL of 15 large pools at the end of 2026-12-28: balances read at block 104,333,699, DefiLlama prices",
    "ok": true,
    "hard": false,
-   "detail": "recompute $6,979,399.78 vs published $6,978,507.75 (+0.01%, tolerance 2.0%)",
+   "detail": "recompute $6,979,399.78 vs published $6,978,507.79 (+0.01%, tolerance 2.0%)",
    "value": 6979399.78,
-   "ref": 6978507.750000001,
+   "ref": 6978507.790000001,
    "diff_pct": 0.013,
    "tol_pct": 2.0
   }
