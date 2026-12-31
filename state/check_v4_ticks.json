@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-31T13:05:16Z",
- "block": 104532018,
+ "as_of": "2026-12-31T19:04:35Z",
+ "block": 104553219,
  "checks": [
   {
    "group": "completeness",
    "name": "v4: every tick holds the liquidity the chain reports",
    "hard": true,
    "ok": true,
-   "detail": "10,758 ticks of 4,141 v4 pools: replayed gross and net liquidity against StateView.getTickLiquidity, 10,758 equal, 0 different, 0 not read",
+   "detail": "10,758 ticks of 4,140 v4 pools: replayed gross and net liquidity against StateView.getTickLiquidity, 10,758 equal, 0 different, 0 not read",
    "value": 10758,
    "different": 0,
    "unread": 0,
