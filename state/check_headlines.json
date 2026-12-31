@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-31T02:22:51Z",
+ "as_of": "2026-12-31T07:47:41Z",
  "data_as_of": "2026-12-30",
- "kpis_generated_at": "2026-12-31T01:50:40Z",
+ "kpis_generated_at": "2026-12-31T07:14:52Z",
  "checks": [
   {
    "group": "headline recompute",
@@ -144,7 +144,7 @@
    "name": "24H TVL tile equals the last day of the TVL series",
    "ok": true,
    "hard": true,
-   "detail": "tile 13330521.64 vs series 13330521.64"
+   "detail": "tile 13330521.74 vs series 13330521.74"
   },
   {
    "group": "headline recompute",
@@ -158,7 +158,7 @@
    "name": "7D TVL tile equals the last day of the TVL series",
    "ok": true,
    "hard": true,
-   "detail": "tile 13330521.64 vs series 13330521.64"
+   "detail": "tile 13330521.74 vs series 13330521.74"
   },
   {
    "group": "headline recompute",
@@ -172,7 +172,7 @@
    "name": "30D TVL tile equals the last day of the TVL series",
    "ok": true,
    "hard": true,
-   "detail": "tile 13330521.64 vs series 13330521.64"
+   "detail": "tile 13330521.74 vs series 13330521.74"
   },
   {
    "group": "headline recompute",
@@ -215,7 +215,7 @@
    "name": "finding: Uniswap share of Avalanche DEX volume, 30 days, from a fresh DefiLlama download",
    "ok": true,
    "hard": true,
-   "detail": "recompute 10.221% vs published 10.221%"
+   "detail": "recompute 10.225% vs published 10.225%"
   },
   {
    "group": "headline recompute",
@@ -233,10 +233,10 @@
    "name": "finding: mevUSDC held by the v4 PoolManager, balance read again, fresh DefiLlama price",
    "ok": true,
    "hard": false,
-   "detail": "recompute $7,455,130.85 vs published $7,453,549.00 (+0.02%, tolerance 10%)",
-   "value": 7455130.85,
-   "ref": 7453549.0,
-   "diff_pct": 0.021,
+   "detail": "recompute $7,468,053.28 vs published $7,467,197.00 (+0.01%, tolerance 10%)",
+   "value": 7468053.28,
+   "ref": 7467197.0,
+   "diff_pct": 0.011,
    "tol_pct": 10
   },
   {
@@ -244,16 +244,16 @@
    "name": "finding: the token is most of DefiLlama's v4 TVL on Avalanche",
    "ok": true,
    "hard": false,
-   "detail": "mevUSDC $7,455,131 against DefiLlama v4 TVL on Avalanche $7,962,460 (2026-12-31); all chains $926,862,112"
+   "detail": "mevUSDC $7,468,053 against DefiLlama v4 TVL on Avalanche $7,962,460 (2026-12-31); all chains $932,835,390"
   },
   {
    "group": "headline recompute",
    "name": "v3 TVL of 15 large pools at the end of 2026-12-30: balances read at block 104,489,829, DefiLlama prices",
    "ok": true,
    "hard": false,
-   "detail": "recompute $6,969,506.44 vs published $6,973,311.88 (-0.05%, tolerance 2.0%)",
+   "detail": "recompute $6,969,506.44 vs published $6,973,311.98 (-0.05%, tolerance 2.0%)",
    "value": 6969506.44,
-   "ref": 6973311.879999999,
+   "ref": 6973311.9799999995,
    "diff_pct": -0.055,
    "tol_pct": 2.0
   }
