@@ -1,14 +1,14 @@
 {
- "as_of": "2027-01-01T01:00:09Z",
- "block": 104570000,
+ "as_of": "2027-01-01T06:53:07Z",
+ "block": 104584982,
  "checks": [
   {
    "group": "completeness",
    "name": "v4: every tick holds the liquidity the chain reports",
    "hard": true,
    "ok": true,
-   "detail": "10,758 ticks of 4,140 v4 pools: replayed gross and net liquidity against StateView.getTickLiquidity, 10,758 equal, 0 different, 0 not read",
-   "value": 10758,
+   "detail": "10,757 ticks of 4,140 v4 pools: replayed gross and net liquidity against StateView.getTickLiquidity, 10,757 equal, 0 different, 0 not read",
+   "value": 10757,
    "different": 0,
    "unread": 0,
    "note": "covers every position, also those not held through the PositionManager"
