@@ -1,20 +1,20 @@
 {
- "as_of": "2027-01-01T12:49:36Z",
+ "as_of": "2027-01-01T18:45:25Z",
  "checks": [
   {
    "group": "completeness",
    "name": "swap chain: each swap starts at the price the previous one ended at",
    "hard": true,
    "ok": true,
-   "detail": "3,301,825 pairs of consecutive swaps in v3 and hookless v4 pools, blocks 94,159,942 to 104,602,764. 3,073,551 (93.1%) are consistent with the pool formula, so no swap is missing between them. 423 do not fit the formula; 419 of them were settled on chain as swaps that passed through a whole position, 0 point to a missing event, 4 are not settled yet. 227,851 pairs are not testable because the liquidity changed between them. By volume: 762,863,023 USD tested, 217,783,194 USD not testable. 46,229 swaps of v4 pools with hooks are left out.",
-   "value": 3073970,
-   "tested": 3073551,
-   "settled_on_chain": 419,
+   "detail": "3,304,259 pairs of consecutive swaps in v3 and hookless v4 pools, blocks 94,159,942 to 104,623,544. 3,075,771 (93.1%) are consistent with the pool formula, so no swap is missing between them. 424 do not fit the formula; 420 of them were settled on chain as swaps that passed through a whole position, 0 point to a missing event, 4 are not settled yet. 228,064 pairs are not testable because the liquidity changed between them. By volume: 763,218,164 USD tested, 219,920,766 USD not testable. 46,315 swaps of v4 pools with hooks are left out.",
+   "value": 3076191,
+   "tested": 3075771,
+   "settled_on_chain": 420,
    "broken": 0,
    "pending": 4,
-   "open": 227851,
-   "tested_volume_usd": 762863023,
-   "open_volume_usd": 217783194,
+   "open": 228064,
+   "tested_volume_usd": 763218164,
+   "open_volume_usd": 219920766,
    "note": "a swap missing from the store between two tested swaps would make the second one inconsistent"
   },
   {
@@ -28,21 +28,21 @@
  ],
  "by_version": {
   "3": {
-   "links": 2644414,
-   "tested": 2459392,
-   "open": 184691,
-   "crossed": 331
+   "links": 2646457,
+   "tested": 2461247,
+   "open": 184878,
+   "crossed": 332
   },
   "4": {
-   "links": 657411,
-   "tested": 614159,
-   "open": 43160,
+   "links": 657802,
+   "tested": 614524,
+   "open": 43186,
    "crossed": 92
   }
  },
  "volume_usd": {
-  "tested": 762863023,
-  "open": 217783194,
+  "tested": 763218164,
+  "open": 219920766,
   "crossed": 177355
  },
  "broken": [],

@@ -1674,5 +1674,9 @@
 "0xf49aa8ffffdcb2c21c3d1e39369ff34b67c9db0a:104515777:25": {
 "ok": true,
 "why": "price before the block and the block's swap logs equal the store"
+},
+"0xd1dcb97a5996b5aa659c2367b3bee61f1701f112:104612073:15": {
+"ok": true,
+"why": "price before the block and the block's swap logs equal the store"
 }
 }

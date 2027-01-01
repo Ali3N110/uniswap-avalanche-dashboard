@@ -1,7 +1,7 @@
 {
- "as_of": "2027-01-01T13:30:14Z",
+ "as_of": "2027-01-01T19:24:19Z",
  "data_as_of": "2026-12-31",
- "kpis_generated_at": "2027-01-01T12:58:41Z",
+ "kpis_generated_at": "2027-01-01T18:53:03Z",
  "checks": [
   {
    "group": "headline recompute",
@@ -137,42 +137,42 @@
    "name": "24H volume / TVL and fee APR follow from the published volume, fees and TVL",
    "ok": true,
    "hard": true,
-   "detail": "volume/TVL 0.4330 vs 0.433, fee APR 4.840% vs 4.84%"
+   "detail": "volume/TVL 0.4331 vs 0.4331, fee APR 4.841% vs 4.841%"
   },
   {
    "group": "headline recompute",
    "name": "24H TVL tile equals the last day of the TVL series",
    "ok": true,
    "hard": true,
-   "detail": "tile 13299352.31 vs series 13299352.31"
+   "detail": "tile 13296391.62 vs series 13296391.62"
   },
   {
    "group": "headline recompute",
    "name": "7D volume / TVL and fee APR follow from the published volume, fees and TVL",
    "ok": true,
    "hard": true,
-   "detail": "volume/TVL 0.2904 vs 0.2904, fee APR 3.513% vs 3.513%"
+   "detail": "volume/TVL 0.2905 vs 0.2905, fee APR 3.514% vs 3.514%"
   },
   {
    "group": "headline recompute",
    "name": "7D TVL tile equals the last day of the TVL series",
    "ok": true,
    "hard": true,
-   "detail": "tile 13299352.31 vs series 13299352.31"
+   "detail": "tile 13296391.62 vs series 13296391.62"
   },
   {
    "group": "headline recompute",
    "name": "30D volume / TVL and fee APR follow from the published volume, fees and TVL",
    "ok": true,
    "hard": true,
-   "detail": "volume/TVL 0.4591 vs 0.4591, fee APR 8.312% vs 8.312%"
+   "detail": "volume/TVL 0.4592 vs 0.4592, fee APR 8.314% vs 8.314%"
   },
   {
    "group": "headline recompute",
    "name": "30D TVL tile equals the last day of the TVL series",
    "ok": true,
    "hard": true,
-   "detail": "tile 13299352.31 vs series 13299352.31"
+   "detail": "tile 13296391.62 vs series 13296391.62"
   },
   {
    "group": "headline recompute",
@@ -215,7 +215,7 @@
    "name": "finding: Uniswap share of Avalanche DEX volume, 30 days, from a fresh DefiLlama download",
    "ok": true,
    "hard": true,
-   "detail": "recompute 10.248% vs published 10.248%"
+   "detail": "recompute 10.258% vs published 10.258%"
   },
   {
    "group": "headline recompute",
@@ -233,10 +233,10 @@
    "name": "finding: mevUSDC held by the v4 PoolManager, balance read again, fresh DefiLlama price",
    "ok": true,
    "hard": false,
-   "detail": "recompute $7,542,759.68 vs published $7,541,507.00 (+0.02%, tolerance 10%)",
-   "value": 7542759.68,
-   "ref": 7541507.0,
-   "diff_pct": 0.017,
+   "detail": "recompute $7,521,523.32 vs published $7,519,671.00 (+0.02%, tolerance 10%)",
+   "value": 7521523.32,
+   "ref": 7519671.0,
+   "diff_pct": 0.025,
    "tol_pct": 10
   },
   {
@@ -244,7 +244,7 @@
    "name": "finding: the token is most of DefiLlama's v4 TVL on Avalanche",
    "ok": true,
    "hard": false,
-   "detail": "mevUSDC $7,542,760 against DefiLlama v4 TVL on Avalanche $8,033,012 (2027-01-01); all chains $923,755,017"
+   "detail": "mevUSDC $7,521,523 against DefiLlama v4 TVL on Avalanche $8,052,721 (2027-01-01); all chains $924,267,755"
   },
   {
    "group": "headline recompute",
