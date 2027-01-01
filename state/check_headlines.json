@@ -1,17 +1,17 @@
 {
- "as_of": "2026-12-31T19:44:30Z",
- "data_as_of": "2026-12-30",
- "kpis_generated_at": "2026-12-31T19:12:27Z",
+ "as_of": "2027-01-01T01:40:08Z",
+ "data_as_of": "2026-12-31",
+ "kpis_generated_at": "2027-01-01T01:07:53Z",
  "checks": [
   {
    "group": "headline recompute",
    "name": "24H volume, valued with DefiLlama hourly prices",
    "ok": true,
    "hard": true,
-   "detail": "recompute $3,864,434.68 vs published $3,864,796.29 (-0.01%, tolerance 1.5%)",
-   "value": 3864434.68,
-   "ref": 3864796.29,
-   "diff_pct": -0.009,
+   "detail": "recompute $5,757,627.43 vs published $5,758,280.09 (-0.01%, tolerance 1.5%)",
+   "value": 5757627.43,
+   "ref": 5758280.09,
+   "diff_pct": -0.011,
    "tol_pct": 1.5
   },
   {
@@ -19,31 +19,31 @@
    "name": "24H swap count recounted from the raw files",
    "ok": true,
    "hard": true,
-   "detail": "recount 10,373 vs published 10,373"
+   "detail": "recount 13,032 vs published 13,032"
   },
   {
    "group": "headline recompute",
    "name": "24H traders recounted from the raw files",
    "ok": true,
    "hard": true,
-   "detail": "recount 1,093 vs published 1,093"
+   "detail": "recount 1,266 vs published 1,266"
   },
   {
    "group": "headline recompute",
    "name": "24H active pools recounted from the raw files",
    "ok": true,
    "hard": true,
-   "detail": "recount 131 vs published 131"
+   "detail": "recount 159 vs published 159"
   },
   {
    "group": "headline recompute",
    "name": "24H LP fees, volume times each swap's fee",
    "ok": true,
    "hard": true,
-   "detail": "recompute $1,435.62 vs published $1,436.23 (-0.04%, tolerance 2.0%)",
-   "value": 1435.62,
-   "ref": 1436.23,
-   "diff_pct": -0.043,
+   "detail": "recompute $1,762.43 vs published $1,763.39 (-0.05%, tolerance 2.0%)",
+   "value": 1762.43,
+   "ref": 1763.39,
+   "diff_pct": -0.055,
    "tol_pct": 2.0
   },
   {
@@ -51,10 +51,10 @@
    "name": "7D volume, valued with DefiLlama hourly prices",
    "ok": true,
    "hard": true,
-   "detail": "recompute $24,839,524.11 vs published $24,841,952.66 (-0.01%, tolerance 1.5%)",
-   "value": 24839524.11,
-   "ref": 24841952.66,
-   "diff_pct": -0.01,
+   "detail": "recompute $27,238,162.49 vs published $27,240,347.36 (-0.01%, tolerance 1.5%)",
+   "value": 27238162.49,
+   "ref": 27240347.36,
+   "diff_pct": -0.008,
    "tol_pct": 1.5
   },
   {
@@ -62,31 +62,31 @@
    "name": "7D swap count recounted from the raw files",
    "ok": true,
    "hard": true,
-   "detail": "recount 64,680 vs published 64,680"
+   "detail": "recount 66,240 vs published 66,240"
   },
   {
    "group": "headline recompute",
    "name": "7D traders recounted from the raw files",
    "ok": true,
    "hard": true,
-   "detail": "recount 4,176 vs published 4,176"
+   "detail": "recount 4,295 vs published 4,295"
   },
   {
    "group": "headline recompute",
    "name": "7D active pools recounted from the raw files",
    "ok": true,
    "hard": true,
-   "detail": "recount 338 vs published 338"
+   "detail": "recount 354 vs published 354"
   },
   {
    "group": "headline recompute",
    "name": "7D LP fees, volume times each swap's fee",
    "ok": true,
    "hard": true,
-   "detail": "recompute $9,008.21 vs published $9,011.70 (-0.04%, tolerance 2.0%)",
-   "value": 9008.21,
-   "ref": 9011.7,
-   "diff_pct": -0.039,
+   "detail": "recompute $9,023.51 vs published $9,027.20 (-0.04%, tolerance 2.0%)",
+   "value": 9023.51,
+   "ref": 9027.2,
+   "diff_pct": -0.041,
    "tol_pct": 2.0
   },
   {
@@ -94,9 +94,9 @@
    "name": "30D volume, valued with DefiLlama hourly prices",
    "ok": true,
    "hard": true,
-   "detail": "recompute $139,155,637.11 vs published $139,152,813.95 (+0.00%, tolerance 1.5%)",
-   "value": 139155637.11,
-   "ref": 139152813.95,
+   "detail": "recompute $139,892,157.57 vs published $139,889,294.41 (+0.00%, tolerance 1.5%)",
+   "value": 139892157.57,
+   "ref": 139889294.41,
    "diff_pct": 0.002,
    "tol_pct": 1.5
   },
@@ -105,31 +105,31 @@
    "name": "30D swap count recounted from the raw files",
    "ok": true,
    "hard": true,
-   "detail": "recount 520,882 vs published 520,882"
+   "detail": "recount 518,701 vs published 518,701"
   },
   {
    "group": "headline recompute",
    "name": "30D traders recounted from the raw files",
    "ok": true,
    "hard": true,
-   "detail": "recount 16,169 vs published 16,169"
+   "detail": "recount 16,010 vs published 16,010"
   },
   {
    "group": "headline recompute",
    "name": "30D active pools recounted from the raw files",
    "ok": true,
    "hard": true,
-   "detail": "recount 921 vs published 921"
+   "detail": "recount 912 vs published 912"
   },
   {
    "group": "headline recompute",
    "name": "30D LP fees, volume times each swap's fee",
    "ok": true,
    "hard": true,
-   "detail": "recompute $70,492.34 vs published $70,495.69 (-0.00%, tolerance 2.0%)",
-   "value": 70492.34,
-   "ref": 70495.69,
-   "diff_pct": -0.005,
+   "detail": "recompute $69,386.12 vs published $69,390.15 (-0.01%, tolerance 2.0%)",
+   "value": 69386.12,
+   "ref": 69390.15,
+   "diff_pct": -0.006,
    "tol_pct": 2.0
   },
   {
@@ -137,52 +137,52 @@
    "name": "24H volume / TVL and fee APR follow from the published volume, fees and TVL",
    "ok": true,
    "hard": true,
-   "detail": "volume/TVL 0.2899 vs 0.2899, fee APR 3.933% vs 3.933%"
+   "detail": "volume/TVL 0.4330 vs 0.433, fee APR 4.840% vs 4.84%"
   },
   {
    "group": "headline recompute",
    "name": "24H TVL tile equals the last day of the TVL series",
    "ok": true,
    "hard": true,
-   "detail": "tile 13330521.75 vs series 13330521.75"
+   "detail": "tile 13299352.31 vs series 13299352.31"
   },
   {
    "group": "headline recompute",
    "name": "7D volume / TVL and fee APR follow from the published volume, fees and TVL",
    "ok": true,
    "hard": true,
-   "detail": "volume/TVL 0.2644 vs 0.2644, fee APR 3.501% vs 3.501%"
+   "detail": "volume/TVL 0.2904 vs 0.2904, fee APR 3.513% vs 3.513%"
   },
   {
    "group": "headline recompute",
    "name": "7D TVL tile equals the last day of the TVL series",
    "ok": true,
    "hard": true,
-   "detail": "tile 13330521.75 vs series 13330521.75"
+   "detail": "tile 13299352.31 vs series 13299352.31"
   },
   {
    "group": "headline recompute",
    "name": "30D volume / TVL and fee APR follow from the published volume, fees and TVL",
    "ok": true,
    "hard": true,
-   "detail": "volume/TVL 0.4636 vs 0.4636, fee APR 8.573% vs 8.573%"
+   "detail": "volume/TVL 0.4591 vs 0.4591, fee APR 8.312% vs 8.312%"
   },
   {
    "group": "headline recompute",
    "name": "30D TVL tile equals the last day of the TVL series",
    "ok": true,
    "hard": true,
-   "detail": "tile 13330521.75 vs series 13330521.75"
+   "detail": "tile 13299352.31 vs series 13299352.31"
   },
   {
    "group": "headline recompute",
    "name": "finding: 7-day volume",
    "ok": true,
    "hard": true,
-   "detail": "recompute $24,839,524.11 vs published $24,841,952.66 (-0.01%, tolerance 1.5%)",
-   "value": 24839524.11,
-   "ref": 24841952.66,
-   "diff_pct": -0.01,
+   "detail": "recompute $27,238,162.49 vs published $27,240,347.36 (-0.01%, tolerance 1.5%)",
+   "value": 27238162.49,
+   "ref": 27240347.36,
+   "diff_pct": -0.008,
    "tol_pct": 1.5
   },
   {
@@ -190,10 +190,10 @@
    "name": "finding: busiest pool over 30 days",
    "ok": true,
    "hard": true,
-   "detail": "recompute $62,909,321.47 vs published $62,909,321.47 (-0.00%, tolerance 2.0%)",
-   "value": 62909321.47,
-   "ref": 62909321.465062,
-   "diff_pct": -0.0,
+   "detail": "recompute $60,507,233.00 vs published $60,507,233.00 (+0.00%, tolerance 2.0%)",
+   "value": 60507233.0,
+   "ref": 60507232.999881,
+   "diff_pct": 0.0,
    "tol_pct": 2.0
   },
   {
@@ -208,24 +208,24 @@
    "name": "top 10 traders' share of 30-day volume",
    "ok": true,
    "hard": true,
-   "detail": "recompute 41.81% vs published 41.81% (tolerance 0.75 points)"
+   "detail": "recompute 43.25% vs published 43.25% (tolerance 0.75 points)"
   },
   {
    "group": "headline recompute",
    "name": "finding: Uniswap share of Avalanche DEX volume, 30 days, from a fresh DefiLlama download",
    "ok": true,
    "hard": true,
-   "detail": "recompute 10.225% vs published 10.225%"
+   "detail": "recompute 10.247% vs published 10.264%"
   },
   {
    "group": "headline recompute",
    "name": "finding: 30-day LP fees",
    "ok": true,
    "hard": true,
-   "detail": "recompute $70,492.34 vs published $70,495.69 (-0.00%, tolerance 2.0%)",
-   "value": 70492.34,
-   "ref": 70495.69,
-   "diff_pct": -0.005,
+   "detail": "recompute $69,386.12 vs published $69,390.15 (-0.01%, tolerance 2.0%)",
+   "value": 69386.12,
+   "ref": 69390.15,
+   "diff_pct": -0.006,
    "tol_pct": 2.0
   },
   {
@@ -233,10 +233,10 @@
    "name": "finding: mevUSDC held by the v4 PoolManager, balance read again, fresh DefiLlama price",
    "ok": true,
    "hard": false,
-   "detail": "recompute $7,498,023.43 vs published $7,496,797.00 (+0.02%, tolerance 10%)",
-   "value": 7498023.43,
-   "ref": 7496797.0,
-   "diff_pct": 0.016,
+   "detail": "recompute $7,513,695.21 vs published $7,511,640.00 (+0.03%, tolerance 10%)",
+   "value": 7513695.21,
+   "ref": 7511640.0,
+   "diff_pct": 0.027,
    "tol_pct": 10
   },
   {
@@ -244,44 +244,44 @@
    "name": "finding: the token is most of DefiLlama's v4 TVL on Avalanche",
    "ok": true,
    "hard": false,
-   "detail": "mevUSDC $7,498,023 against DefiLlama v4 TVL on Avalanche $7,994,954 (2026-12-31); all chains $917,083,475"
+   "detail": "mevUSDC $7,513,695 against DefiLlama v4 TVL on Avalanche $7,999,512 (2026-12-31); all chains $920,397,927"
   },
   {
    "group": "headline recompute",
-   "name": "v3 TVL of 16 large pools at the end of 2026-12-30: balances read at block 104,489,829, DefiLlama prices",
+   "name": "v3 TVL of 13 large pools at the end of 2026-12-31: balances read at block 104,567,377, DefiLlama prices",
    "ok": true,
    "hard": false,
-   "detail": "recompute $6,973,943.87 vs published $6,977,741.34 (-0.05%, tolerance 2.0%)",
-   "value": 6973943.87,
-   "ref": 6977741.339999999,
-   "diff_pct": -0.054,
+   "detail": "recompute $6,736,784.12 vs published $6,728,671.66 (+0.12%, tolerance 2.0%)",
+   "value": 6736784.12,
+   "ref": 6728671.659999998,
+   "diff_pct": 0.121,
    "tol_pct": 2.0
   }
  ],
  "recompute": {
   "24H": {
-   "volume": 3864434.68,
-   "lp_fees": 1435.62,
-   "swaps": 10373,
-   "traders": 1093,
-   "active_pools": 131,
+   "volume": 5757627.43,
+   "lp_fees": 1762.43,
+   "swaps": 13032,
+   "traders": 1266,
+   "active_pools": 159,
    "unpriced_swaps": 23
   },
   "7D": {
-   "volume": 24839524.11,
-   "lp_fees": 9008.21,
-   "swaps": 64680,
-   "traders": 4176,
-   "active_pools": 338,
+   "volume": 27238162.49,
+   "lp_fees": 9023.51,
+   "swaps": 66240,
+   "traders": 4295,
+   "active_pools": 354,
    "unpriced_swaps": 163
   },
   "30D": {
-   "volume": 139155637.11,
-   "lp_fees": 70492.34,
-   "swaps": 520882,
-   "traders": 16169,
-   "active_pools": 921,
-   "unpriced_swaps": 1405
+   "volume": 139892157.57,
+   "lp_fees": 69386.12,
+   "swaps": 518701,
+   "traders": 16010,
+   "active_pools": 912,
+   "unpriced_swaps": 1369
   }
  },
  "method": "raw CSV rows, DefiLlama hourly prices, stable side first else mean of both sides"
